@@ -25,4 +25,6 @@
   <PostgresMainDb>radarr-main</PostgresMainDb>
   <PostgresLogDb>radarr-log</PostgresLogDb>
   <Theme>auto</Theme>
+  <AllowedHosts></AllowedHosts>
+  <TrustedNetworks></TrustedNetworks>
 </Config>
