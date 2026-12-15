@@ -60,11 +60,11 @@ radarr_flg_config: false
 #       PATCH: Safe - Usually requires no role updates.
 #   RECOMMEND: Only increment MINOR.PATCH.
 #
-# Default: 'v6.4.4.10685'.
+# Default: 'v7.0.3.10918'.
 #
 # Reference:
 # * https://github.com/Radarr/Radarr/releases/latest
-radarr_srv_version: 'v6.4.4.10685'
+radarr_srv_version: 'v7.0.3.10918'
 
 # Github access token (radarr).
 #
